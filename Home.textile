@@ -1,3 +1,5 @@
 Welcome to the mobile_app_android wiki!
 
-this is a test
+{{toc}}
+
+h1. this is a test
